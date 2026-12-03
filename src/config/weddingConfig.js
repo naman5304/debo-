@@ -27,7 +27,7 @@ export const weddingConfig = {
     groomDisplay: 'Prithviraj',
     monogram: 'D & P',
     inviteHeading: 'Shubho Bibaho',
-    auspiciousMantra: 'Om Ganeshaye Namah',
+    auspiciousMantra: 'ॐ श्री गणेशाय नमः',
     inviteIntro:
       'With the blessings of the Almighty and all our elders, we, Amit and Josodhara Kundu, invite you to the wedding ceremony of our Elder Daughter:',
     connector: 'With',
@@ -106,6 +106,8 @@ export const weddingConfig = {
     isTemporary: false,
     temporaryNotice: '',
     venueName: 'Ganapati’s Riverside Pavilion',
+    mapCardTitle: 'Ganpatis River Side Pavilion | Riverside pavilion',
+    mapCardSubtitle: 'Biye & Saat Paak • 5:30 PM',
     addressLine1: '100, Foreshore Road, Shibpur',
     addressLine2: 'Howrah - 711102',
     cityShort: 'HOWRAH, WEST BENGAL',

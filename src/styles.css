@@ -424,12 +424,12 @@ body {
 }
 
 .plaque-city {
-  font-family: 'Montserrat', sans-serif;
-  font-size: clamp(8.5px, 2.2vw, 9.8px);
+  font-family: 'Noto Sans Devanagari', 'Nirmala UI', 'Montserrat', sans-serif;
+  font-size: clamp(11px, 2.8vw, 13px);
   font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  letter-spacing: normal;
   color: #5b1111;
+  margin-top: 2px;
 }
 
 /* Cover Bengali Bride & Groom Cutout */
@@ -666,11 +666,11 @@ body {
 }
 
 .hero-auspicious-mantra {
-  font-family: 'Cormorant Garamond', serif;
-  font-style: italic;
-  font-size: 13.5px;
+  font-family: 'Noto Sans Devanagari', 'Nirmala UI', 'Cormorant Garamond', sans-serif;
+  font-style: normal;
+  font-size: 14px;
   font-weight: 600;
-  letter-spacing: 0.12em;
+  letter-spacing: normal;
   color: var(--gold-bright);
   text-shadow: 0 2px 10px rgba(0, 0, 0, 0.8);
   margin-bottom: 10px;
@@ -1335,7 +1335,7 @@ body {
 }
 
 .map-info-bar {
-  padding: 11px 14px;
+  padding: 12px 14px;
   background: rgba(45, 4, 11, 0.96);
   border-top: 1px solid var(--border-gold);
   display: flex;
@@ -1343,6 +1343,41 @@ body {
   justify-content: space-between;
   gap: 8px;
   text-align: left;
+}
+
+.map-info-bar-stacked {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 10px;
+}
+
+.map-action-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.map-bar-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(89, 10, 25, 0.9);
+  border: 1px solid rgba(232, 195, 115, 0.48);
+  color: var(--gold-bright);
+  font-family: 'Montserrat', sans-serif;
+  font-size: 9.5px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.map-bar-btn:hover {
+  background: #781024;
+  border-color: var(--gold-bright);
 }
 
 .map-info-title {
