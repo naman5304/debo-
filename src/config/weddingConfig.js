@@ -37,6 +37,12 @@ export const weddingConfig = {
       'Mr. Amit & Mrs. Josodhara Kundu • Mrs. Moushumi & Mr. Tapas Tantubay',
   },
 
+  credit: {
+    prefix: 'E-Invite by',
+    handle: '@the_creativeedge.in',
+    url: 'https://www.instagram.com/the_creativeedge.in/',
+  },
+
   // --------------------------------------------------------------------------
   // Date & Time Configuration (Derived from WEDDING_DATE_ISO above)
   // --------------------------------------------------------------------------

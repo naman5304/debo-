@@ -235,6 +235,17 @@ export default function App() {
               <p className="footer-families">
                 {weddingConfig.couple.footerFamilies}
               </p>
+              <div className="footer-credit">
+                <span>{weddingConfig.credit.prefix} </span>
+                <a
+                  href={weddingConfig.credit.url}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="footer-credit-link"
+                >
+                  {weddingConfig.credit.handle}
+                </a>
+              </div>
             </div>
           </footer>
         </div>
